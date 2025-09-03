@@ -1,0 +1,74 @@
+# 🎲 Monte Carlo Simulation for Stock Portfolio Optimization
+
+This project applies **Monte Carlo simulation** to a stock portfolio of **Apple (AAPL), Microsoft (MSFT), Amazon (AMZN), Google (GOOG), and Tesla (TSLA)**.  
+It demonstrates how to simulate portfolio performance, assess risk, and identify the **optimal portfolio allocation** using the **efficient frontier** and **Sharpe ratio**.
+
+
+## 📂 Project Structure
+
+
+## 🛠️ Tech Stack
+- **Python**  
+- **NumPy, Pandas** → Data handling  
+- **yfinance** → Fetching real stock data  
+- **Matplotlib** → Visualization  
+
+
+## 📊 Project Steps
+1. **Data Fetching**  
+   - Pulled 5 years of stock data (AAPL, MSFT, AMZN, GOOG, TSLA) using Yahoo Finance API.  
+
+2. **Daily Returns & Covariance**  
+   - Calculated daily returns, mean returns, and covariance matrix for risk modeling.  
+
+3. **Monte Carlo Simulation**  
+   - Ran 1,000 simulations of portfolio paths over 252 trading days.  
+   - Generated distributions of possible portfolio outcomes.  
+
+   ![Portfolio Simulation](portfolio_simulation.png)
+
+4. **Risk Assessment**  
+   - Estimated expected portfolio value and 95% confidence bounds.  
+   - Example results:  
+     - Mean Value: **$10,828.40**  
+     - Worst Case (95%): **$7,925.17**  
+     - Best Case (95%): **$14,185.28**
+
+5. **Portfolio Optimization**  
+   - Generated 1,000 random portfolios.  
+   - Calculated **return, volatility, Sharpe ratio** for each.  
+   - Selected the portfolio with the **highest Sharpe ratio**.  
+
+   ![Efficient Frontier](efficient_frontier.png)
+
+
+## ⭐ Results
+- **Optimal Portfolio Weights:**  
+  - AAPL: 32.49%  
+  - MSFT: 17.30%  
+  - AMZN: 31.38%  
+  - GOOG: 9.64%  
+  - TSLA: 9.20%  
+
+- **Performance:**  
+  - Annualized Return: **0.65%**  
+  - Annualized Volatility: **17.04%**  
+  - Sharpe Ratio: **0.04**
+
+
+## 📑 Key Takeaways
+- Monte Carlo simulation reveals a **range of possible outcomes**.  
+- Confidence intervals show both **risk and upside potential**.  
+- The **efficient frontier** highlights the best risk-return tradeoff.  
+- Practical application of **quantitative finance + Python**.  
+
+
+## 🔗 Links
+- 📖 Medium Article: *coming soon*  
+- 🐍 Colab Notebook: *(coming soon)*  
+
+
+## ✍️ Author
+**Kamran Suleyman**  
+Graduate Student – Saint Louis University  
+Passionate about data, finance, and digital transformation.  
